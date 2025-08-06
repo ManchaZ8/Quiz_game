@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  width: 360px;
+  height: 720px;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+  background: 
+    linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.3)), 
+    url("./assets/img/space invaders.gif");
+  background-size: cover;
+  image-rendering: pixelated;
+  background-repeat: no-repeat;
+  background-position: center;
+  font-family: "Pixelify Sans", sans-serif;
+  position: relative;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+canvas {
+  display: block;
+  margin: auto;
+  background: rgba(0, 0, 0, 0.7);
+  border: 5px solid #00ff99;
+  border-radius: 20px;
+  animation: fadeInUp 1.5s ease forwards;
+  image-rendering: pixelated;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
